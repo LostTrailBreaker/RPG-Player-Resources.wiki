@@ -2,7 +2,7 @@
 - ## [[Engines]]
 	- CERTAINTY
 	- RECLUSE
-- ## Homegrown [[MOSAICS]]
+- ## Homegrown [MOSAICS](https://github.com/LostTrailBreaker/RPG-Player-Resources/wiki/Mosaics)
 	- CLASSLESS
 	- DEPRIVED
 	- DEPLETION - also use **Resource Dice**
