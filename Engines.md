@@ -10,15 +10,15 @@ In this case, the GM will describe the current situation and the players will cr
 
 Both parties should consider these things:
 
-**Action** - What specifically is their plan?
-**Outcome** - What is the desired outcome of the action? What would it look like?
+**Action** - What specifically is their plan? <br>
+**Outcome** - What is the desired outcome of the action? What would it look like? <br>
 **Leverage** - Why will this plan work?
 
 After listening to the plan, the GM then decides which of the following **Forecasts** best fits the plan:
 
-**Blocked** - Something is stopping you
-**Messy** - The plan works, but it creates another problem or there is a cost
-**Clean** - The plan succeeds completely, maybe even better than expected
+**Blocked** - Something is stopping you <br>
+**Messy** - The plan works, but it creates another problem or there is a cost <br>
+**Clean** - The plan succeeds completely, maybe even better than expected <br>
 
 Once the forecast is determined, the GM describes the situation and the players decide whether or not to act, modify their plan, or try something else.
 
