@@ -177,7 +177,7 @@ For most things, I prefer to use Resource Dice over Depletion because it allows 
 >4.  **Light** - Torches (1 stone) - d6 - roll per exploration action (so 3x per >hour). Dungeons.
 >5.  **Light** - Lamps (1 stone) - d6 - roll per hour.
 >6.  Ammunition - arrows (1 stone) - d6 - roll after every combat or hunt. 
->7.  Ammunition - bullets or other ammunition that requires reloading - d6 - roll >after every combat **turn.** This means you can end up having to reload (spend an >action) during a combat. The plus is that a full ammo box (1 stone) might include >enough ammo for several reloads.
+>7.  Ammunition - bullets or other ammunition that requires reloading - d6 - roll >after every combat **turn.** This means you can end up having to >reload (spend an >action) during a combat. The plus is that a full ammo box (1 stone) might include >enough ammo for several reloads.
 >8.  Charges - purchased wands - d6 - after every use. Wands are also awesome, >because they're small and don't take up inventory space!
 >9.  Charges - irreplaceable ancient crap - d8 - after every use.
 >
