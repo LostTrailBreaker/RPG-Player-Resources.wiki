@@ -1,4 +1,4 @@
-## Welcome to my RPG Resources page!## Welcome to my RPG Resources page!
+## Welcome to my RPG Resources page!
 
 Here you can find resources for all the TTRPGs I am currently running or have done in the past. Feel free to look around.
 
