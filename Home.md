@@ -12,4 +12,4 @@ Here you can find resources for all the TTRPGs I am currently running or have do
 - [[UNPATCHED Rules (by ClockworkAlchemist)]]
     - [[Engines]]
     - [[Mosaics]]
-    - [[UNPATCHED Character Sheet]]
+    - [UNPATCHED Character Sheet](https://docs.google.com/document/d/1IFYk_5UhAIBUh382kpiO2hOyrcsOcV41)
